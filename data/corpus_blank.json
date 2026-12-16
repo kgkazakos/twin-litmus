@@ -1,0 +1,6 @@
+{
+  "corpus_id": "corpus_blank",
+  "domain_label": "PebbleLedger",
+  "description": "Empty negative-control corpus (n=0 documents)",
+  "documents": []
+}

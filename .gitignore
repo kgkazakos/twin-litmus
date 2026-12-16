@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# twin-litmus local runs & workspace artifacts
+.DS_Store
+runs/
+.agents/
+.gemini/
+SPEC.md
+AGENTS.md

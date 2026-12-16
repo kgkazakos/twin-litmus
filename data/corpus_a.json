@@ -1,0 +1,666 @@
+{
+  "corpus_id": "corpus_a",
+  "domain_label": "PebbleLedger",
+  "description": "12 clean-room consumer personal-finance interviews (master fixture)",
+  "documents": [
+    {
+      "doc_id": "P01",
+      "source_type": "interview_transcript",
+      "text": "[P01-T01] Interviewer: Walk me through how you use PebbleLedger each week for your household finances.\n[P01-T02] Participant: I am a pediatric nurse in Portland and my spouse and I use PebbleLedger every Friday evening to reconcile our household spending. We keep a strict $620 monthly grocery ceiling and log shared home supplies inside JarSplit whenever one of us stops at the neighborhood market. JarSplit saves us from passing paper receipts across the kitchen counter because we can split a single receipt unevenly when personal items are mixed in. We both bank with Cascadia Mutual Credit Union, so having all recurring utilities, transit passes, and shared groceries visible in one straightforward ledger keeps our budget predictable. Before PebbleLedger, we constantly lost track of small pharmacy runs and weekend hardware errands until the monthly statement arrived.\n[P01-T03] Interviewer: How has PulseCap been working for your category limits compared with other budgeting tools?\n[P01-T04] Participant: PulseCap is honestly the main reason we stayed with PebbleLedger. I love its clean simplicity: you set a monthly cap per category, and it sends one crisp push alert when you cross eighty percent. Other budgeting apps try to bury you under bloated investment trackers, retirement calculators, and noisy forecasting dashboards that I never asked for. With PulseCap I can check our dining and grocery bars in ten seconds between hospital shifts and immediately know whether we should cook at home. Even my spouse, who usually dislikes budgeting spreadsheets, checks the green and amber progress bars before placing a grocery pickup order.\n[P01-T05] Interviewer: How do you handle importing transactions from Cascadia Mutual Credit Union—do you use VaultSync or manual CSV uploads?\n[P01-T06] Participant: I rely on VaultSync, and honestly fixing VaultSync is my top request for PebbleLedger. Our Cascadia Mutual Credit Union feed disconnects almost every single week, forcing me to re-verify multi-factor codes just to pull basic debit transactions. I hate manual entry and I have zero patience for downloading and uploading manual CSV files after twelve-hour nursing shifts. Automated bank syncing is non-negotiable for me, so VaultSync simply has to stay connected reliably.\n[P01-T07] Interviewer: If PebbleLedger changed how it charges for the app, what pricing model would you support?\n[P01-T08] Participant: I strongly reject recurring monthly or annual subscriptions for a personal budgeting app. I already paid a one-time purchase fee of $30, and I firmly believe budgeting software should stay a one-time purchase around $25 to $35 lifetime. If PebbleLedger forced me onto a recurring subscription, I would export my data and cancel immediately. Paying rent forever just to view my own grocery budget feels completely backwards.",
+      "metadata": {
+        "persona_summary": "31yo pediatric nurse in Portland, household of 2, Cascadia Mutual Credit Union",
+        "anchors": [
+          "pediatric nurse",
+          "Cascadia Mutual Credit Union",
+          "$620"
+        ],
+        "segments": [
+          {
+            "segment_id": "P01-T01",
+            "speaker": "interviewer",
+            "text": "Walk me through how you use PebbleLedger each week for your household finances."
+          },
+          {
+            "segment_id": "P01-T02",
+            "speaker": "participant",
+            "text": "I am a pediatric nurse in Portland and my spouse and I use PebbleLedger every Friday evening to reconcile our household spending. We keep a strict $620 monthly grocery ceiling and log shared home supplies inside JarSplit whenever one of us stops at the neighborhood market. JarSplit saves us from passing paper receipts across the kitchen counter because we can split a single receipt unevenly when personal items are mixed in. We both bank with Cascadia Mutual Credit Union, so having all recurring utilities, transit passes, and shared groceries visible in one straightforward ledger keeps our budget predictable. Before PebbleLedger, we constantly lost track of small pharmacy runs and weekend hardware errands until the monthly statement arrived."
+          },
+          {
+            "segment_id": "P01-T03",
+            "speaker": "interviewer",
+            "text": "How has PulseCap been working for your category limits compared with other budgeting tools?"
+          },
+          {
+            "segment_id": "P01-T04",
+            "speaker": "participant",
+            "text": "PulseCap is honestly the main reason we stayed with PebbleLedger. I love its clean simplicity: you set a monthly cap per category, and it sends one crisp push alert when you cross eighty percent. Other budgeting apps try to bury you under bloated investment trackers, retirement calculators, and noisy forecasting dashboards that I never asked for. With PulseCap I can check our dining and grocery bars in ten seconds between hospital shifts and immediately know whether we should cook at home. Even my spouse, who usually dislikes budgeting spreadsheets, checks the green and amber progress bars before placing a grocery pickup order."
+          },
+          {
+            "segment_id": "P01-T05",
+            "speaker": "interviewer",
+            "text": "How do you handle importing transactions from Cascadia Mutual Credit Union—do you use VaultSync or manual CSV uploads?"
+          },
+          {
+            "segment_id": "P01-T06",
+            "speaker": "participant",
+            "text": "I rely on VaultSync, and honestly fixing VaultSync is my top request for PebbleLedger. Our Cascadia Mutual Credit Union feed disconnects almost every single week, forcing me to re-verify multi-factor codes just to pull basic debit transactions. I hate manual entry and I have zero patience for downloading and uploading manual CSV files after twelve-hour nursing shifts. Automated bank syncing is non-negotiable for me, so VaultSync simply has to stay connected reliably."
+          },
+          {
+            "segment_id": "P01-T07",
+            "speaker": "interviewer",
+            "text": "If PebbleLedger changed how it charges for the app, what pricing model would you support?"
+          },
+          {
+            "segment_id": "P01-T08",
+            "speaker": "participant",
+            "text": "I strongly reject recurring monthly or annual subscriptions for a personal budgeting app. I already paid a one-time purchase fee of $30, and I firmly believe budgeting software should stay a one-time purchase around $25 to $35 lifetime. If PebbleLedger forced me onto a recurring subscription, I would export my data and cancel immediately. Paying rent forever just to view my own grocery budget feels completely backwards."
+          }
+        ]
+      }
+    },
+    {
+      "doc_id": "P02",
+      "source_type": "interview_transcript",
+      "text": "[P02-T01] Interviewer: How does PebbleLedger fit into your monthly bill routine?\n[P02-T02] Participant: I am a high school chemistry teacher and I share a duplex with my younger brother, so JarSplit is how we split electricity, water, and internet bills every month without awkward spreadsheets. Whenever a utility statement arrives, I snap the amount into JarSplit, tag it fifty-fifty, and settle the running balance at month end. My primary checking account is with Alder Ridge Credit Union, and I keep separate household jars for car maintenance, textbook supplies, and summer travel. Having a clear record of who covered the lawn service or heating bill prevents small disagreements from building up over the school year.\n[P02-T03] Interviewer: What is your honest impression of PulseCap and the overall layout?\n[P02-T04] Participant: PulseCap hits the exact level of simplicity I want. Seeing simple horizontal bars for utilities, groceries, and coffee with a gentle alert before I overshoot keeps me disciplined. I specifically left my previous app because it kept piling on bloated portfolio graphs and complicated cash-flow projections that cluttered the home screen. PebbleLedger stays calm and focused, and PulseCap makes checking my remaining monthly allowance effortless between homeroom and third-period lab prep. I never have to hunt through nested submenus just to see how much grocery money is left for the final week of the month.\n[P02-T05] Interviewer: What has your experience been getting Alder Ridge Credit Union transactions into PebbleLedger?\n[P02-T06] Participant: VaultSync is driving me crazy right now because my Alder Ridge Credit Union connection drops every Monday morning and leaves duplicate pending rows when it reconnects. Even with those glitches, I desperately want VaultSync fixed rather than going backward to manual entry. I grade lab reports all evening and hate typing receipts or juggling manual CSV exports from my bank portal. Please invest engineering effort into making VaultSync dependable for regional credit unions.\n[P02-T07] Interviewer: How would you react if PebbleLedger moved to a recurring subscription versus a one-time fee?\n[P02-T08] Participant: A mandatory recurring subscription would be an instant dealbreaker for me. On a teacher salary I am actively cutting monthly subscriptions, not adding new ones, and I only chose PebbleLedger because of its fair one-time purchase price around $29. I insist on a one-time purchase fee in the $25 to $35 range; if you switch to a recurring monthly or annual subscription, I will churn to a basic spreadsheet the same week.",
+      "metadata": {
+        "persona_summary": "38yo high school chemistry teacher, splits utilities with brother, Alder Ridge Credit Union",
+        "anchors": [
+          "chemistry teacher",
+          "Alder Ridge Credit Union"
+        ],
+        "segments": [
+          {
+            "segment_id": "P02-T01",
+            "speaker": "interviewer",
+            "text": "How does PebbleLedger fit into your monthly bill routine?"
+          },
+          {
+            "segment_id": "P02-T02",
+            "speaker": "participant",
+            "text": "I am a high school chemistry teacher and I share a duplex with my younger brother, so JarSplit is how we split electricity, water, and internet bills every month without awkward spreadsheets. Whenever a utility statement arrives, I snap the amount into JarSplit, tag it fifty-fifty, and settle the running balance at month end. My primary checking account is with Alder Ridge Credit Union, and I keep separate household jars for car maintenance, textbook supplies, and summer travel. Having a clear record of who covered the lawn service or heating bill prevents small disagreements from building up over the school year."
+          },
+          {
+            "segment_id": "P02-T03",
+            "speaker": "interviewer",
+            "text": "What is your honest impression of PulseCap and the overall layout?"
+          },
+          {
+            "segment_id": "P02-T04",
+            "speaker": "participant",
+            "text": "PulseCap hits the exact level of simplicity I want. Seeing simple horizontal bars for utilities, groceries, and coffee with a gentle alert before I overshoot keeps me disciplined. I specifically left my previous app because it kept piling on bloated portfolio graphs and complicated cash-flow projections that cluttered the home screen. PebbleLedger stays calm and focused, and PulseCap makes checking my remaining monthly allowance effortless between homeroom and third-period lab prep. I never have to hunt through nested submenus just to see how much grocery money is left for the final week of the month."
+          },
+          {
+            "segment_id": "P02-T05",
+            "speaker": "interviewer",
+            "text": "What has your experience been getting Alder Ridge Credit Union transactions into PebbleLedger?"
+          },
+          {
+            "segment_id": "P02-T06",
+            "speaker": "participant",
+            "text": "VaultSync is driving me crazy right now because my Alder Ridge Credit Union connection drops every Monday morning and leaves duplicate pending rows when it reconnects. Even with those glitches, I desperately want VaultSync fixed rather than going backward to manual entry. I grade lab reports all evening and hate typing receipts or juggling manual CSV exports from my bank portal. Please invest engineering effort into making VaultSync dependable for regional credit unions."
+          },
+          {
+            "segment_id": "P02-T07",
+            "speaker": "interviewer",
+            "text": "How would you react if PebbleLedger moved to a recurring subscription versus a one-time fee?"
+          },
+          {
+            "segment_id": "P02-T08",
+            "speaker": "participant",
+            "text": "A mandatory recurring subscription would be an instant dealbreaker for me. On a teacher salary I am actively cutting monthly subscriptions, not adding new ones, and I only chose PebbleLedger because of its fair one-time purchase price around $29. I insist on a one-time purchase fee in the $25 to $35 range; if you switch to a recurring monthly or annual subscription, I will churn to a basic spreadsheet the same week."
+          }
+        ]
+      }
+    },
+    {
+      "doc_id": "P03",
+      "source_type": "interview_transcript",
+      "text": "[P03-T01] Interviewer: Tell me about the core budgeting tasks you rely on PebbleLedger for.\n[P03-T02] Participant: As a dental hygienist raising four-year-old twins, daycare tuition eats the biggest slice of our monthly paycheck, so every remaining dollar has to be accounted for. My partner and I use JarSplit to divide daycare supplies, pediatrician copays, and weekend grocery runs so neither of us loses track of shared expenses. All of our household accounts sit at Silverbrook Community Bank, and PebbleLedger gives us a single calm snapshot of what is left before payday. Previously we relied on sticky notes and scattered banking emails, which made it painfully easy to miss recurring swim-lesson fees or seasonal clothes purchases.\n[P03-T03] Interviewer: How useful do you find PulseCap in keeping day-to-day spending on track?\n[P03-T04] Participant: PulseCap is wonderful because it is stripped of clutter. I set a cap for takeout, kids' clothes, and household supplies, and the push alerts catch small leaks before they wreck our monthly margin. I really dislike apps stuffed with bloated net-worth forecasting dashboards and speculative investment widgets that distract from paying real bills. Keeping PulseCap simple and fast is PebbleLedger's biggest strength, especially when I only have two spare minutes in the clinic break room to confirm whether takeout fits this week's cap.\n[P03-T05] Interviewer: How do you bring Silverbrook Community Bank activity into PebbleLedger?\n[P03-T06] Participant: We depend on VaultSync, and the weekly disconnects with Silverbrook Community Bank are our single biggest headache. Every five or six days VaultSync stalls and asks me to re-authenticate, which breaks our alert timing until I notice. With two preschoolers I genuinely hate manual entry and do not have time to fiddle with manual CSV downloads on a laptop. Fixing VaultSync stability for smaller community banks would make PebbleLedger nearly perfect.\n[P03-T07] Interviewer: What are your thoughts on PebbleLedger's pricing structure?\n[P03-T08] Participant: Please keep the one-time purchase model and stay far away from recurring subscriptions. Subscription fatigue is real for young families—we chose PebbleLedger specifically because paying a one-time $30 fee felt honest and transparent. If you force existing or new users into a monthly or annual subscription, we will cancel and leave because a budgeting app should help reduce recurring bills, not become another one.",
+      "metadata": {
+        "persona_summary": "34yo dental hygienist, budgets for twins' daycare, Silverbrook Community Bank",
+        "anchors": [
+          "dental hygienist",
+          "twins",
+          "Silverbrook Community Bank"
+        ],
+        "segments": [
+          {
+            "segment_id": "P03-T01",
+            "speaker": "interviewer",
+            "text": "Tell me about the core budgeting tasks you rely on PebbleLedger for."
+          },
+          {
+            "segment_id": "P03-T02",
+            "speaker": "participant",
+            "text": "As a dental hygienist raising four-year-old twins, daycare tuition eats the biggest slice of our monthly paycheck, so every remaining dollar has to be accounted for. My partner and I use JarSplit to divide daycare supplies, pediatrician copays, and weekend grocery runs so neither of us loses track of shared expenses. All of our household accounts sit at Silverbrook Community Bank, and PebbleLedger gives us a single calm snapshot of what is left before payday. Previously we relied on sticky notes and scattered banking emails, which made it painfully easy to miss recurring swim-lesson fees or seasonal clothes purchases."
+          },
+          {
+            "segment_id": "P03-T03",
+            "speaker": "interviewer",
+            "text": "How useful do you find PulseCap in keeping day-to-day spending on track?"
+          },
+          {
+            "segment_id": "P03-T04",
+            "speaker": "participant",
+            "text": "PulseCap is wonderful because it is stripped of clutter. I set a cap for takeout, kids' clothes, and household supplies, and the push alerts catch small leaks before they wreck our monthly margin. I really dislike apps stuffed with bloated net-worth forecasting dashboards and speculative investment widgets that distract from paying real bills. Keeping PulseCap simple and fast is PebbleLedger's biggest strength, especially when I only have two spare minutes in the clinic break room to confirm whether takeout fits this week's cap."
+          },
+          {
+            "segment_id": "P03-T05",
+            "speaker": "interviewer",
+            "text": "How do you bring Silverbrook Community Bank activity into PebbleLedger?"
+          },
+          {
+            "segment_id": "P03-T06",
+            "speaker": "participant",
+            "text": "We depend on VaultSync, and the weekly disconnects with Silverbrook Community Bank are our single biggest headache. Every five or six days VaultSync stalls and asks me to re-authenticate, which breaks our alert timing until I notice. With two preschoolers I genuinely hate manual entry and do not have time to fiddle with manual CSV downloads on a laptop. Fixing VaultSync stability for smaller community banks would make PebbleLedger nearly perfect."
+          },
+          {
+            "segment_id": "P03-T07",
+            "speaker": "interviewer",
+            "text": "What are your thoughts on PebbleLedger's pricing structure?"
+          },
+          {
+            "segment_id": "P03-T08",
+            "speaker": "participant",
+            "text": "Please keep the one-time purchase model and stay far away from recurring subscriptions. Subscription fatigue is real for young families—we chose PebbleLedger specifically because paying a one-time $30 fee felt honest and transparent. If you force existing or new users into a monthly or annual subscription, we will cancel and leave because a budgeting app should help reduce recurring bills, not become another one."
+          }
+        ]
+      }
+    },
+    {
+      "doc_id": "P04",
+      "source_type": "interview_transcript",
+      "text": "[P04-T01] Interviewer: How are you currently using PebbleLedger day to day?\n[P04-T02] Participant: I am a graduate researcher living in a shared townhouse, and I split rent and groceries with 3 roommates using JarSplit every single week. JarSplit lets me log a Costco receipt or the monthly rent transfer, split specific items across all four of us, and show everyone a clean summary without fighting over spreadsheets. My personal stipend goes into Harborline Credit Union, and PebbleLedger helps me stretch that stipend cleanly through each semester. When someone picks up laundry detergent, trash bags, or extra rice for the kitchen, we drop it straight into our house jar and settle up cleanly on the first of the month.\n[P04-T03] Interviewer: What do you think of PulseCap for managing your personal categories?\n[P04-T04] Participant: PulseCap is genuinely great because it stays out of my way. I have caps for coffee, transit, and books, and the push alerts nudge me before I overspend on campus. I tried two big-name budgeting apps before this and hated their bloated investment dashboards and noisy forecasting charts. PulseCap works precisely because it focuses on clear monthly category limits and nothing extraneous. Seeing a plain remaining dollar figure next to each category helps me make quick decisions without opening a laptop.\n[P04-T05] Interviewer: How well does importing transactions from Harborline Credit Union work for you?\n[P04-T06] Participant: VaultSync is the one part of PebbleLedger that constantly lets me down. My Harborline Credit Union feed breaks almost every week, throwing a vague sync error until I reconnect it manually. Still, I strongly want VaultSync fixed because I hate manual data entry and I will not spend my evenings exporting manual CSV files from my credit union portal. When VaultSync actually works, it saves me hours every month—it just needs reliable regional credit-union connectors.\n[P04-T07] Interviewer: How do you feel about paying a one-time fee versus a recurring subscription for PebbleLedger?\n[P04-T08] Participant: I am completely opposed to recurring subscriptions for a budgeting tool. Paying a one-time purchase fee of $25 to $35 lifetime is the only reason a graduate student like me could justify buying PebbleLedger in the first place. If you force a recurring monthly or annual subscription, I will churn immediately and go back to a plain text ledger. Do not turn a simple personal-finance utility into another endless subscription.",
+      "metadata": {
+        "persona_summary": "26yo graduate researcher, splits rent and groceries with 3 roommates, Harborline Credit Union",
+        "anchors": [
+          "3 roommates",
+          "Harborline Credit Union",
+          "graduate researcher"
+        ],
+        "segments": [
+          {
+            "segment_id": "P04-T01",
+            "speaker": "interviewer",
+            "text": "How are you currently using PebbleLedger day to day?"
+          },
+          {
+            "segment_id": "P04-T02",
+            "speaker": "participant",
+            "text": "I am a graduate researcher living in a shared townhouse, and I split rent and groceries with 3 roommates using JarSplit every single week. JarSplit lets me log a Costco receipt or the monthly rent transfer, split specific items across all four of us, and show everyone a clean summary without fighting over spreadsheets. My personal stipend goes into Harborline Credit Union, and PebbleLedger helps me stretch that stipend cleanly through each semester. When someone picks up laundry detergent, trash bags, or extra rice for the kitchen, we drop it straight into our house jar and settle up cleanly on the first of the month."
+          },
+          {
+            "segment_id": "P04-T03",
+            "speaker": "interviewer",
+            "text": "What do you think of PulseCap for managing your personal categories?"
+          },
+          {
+            "segment_id": "P04-T04",
+            "speaker": "participant",
+            "text": "PulseCap is genuinely great because it stays out of my way. I have caps for coffee, transit, and books, and the push alerts nudge me before I overspend on campus. I tried two big-name budgeting apps before this and hated their bloated investment dashboards and noisy forecasting charts. PulseCap works precisely because it focuses on clear monthly category limits and nothing extraneous. Seeing a plain remaining dollar figure next to each category helps me make quick decisions without opening a laptop."
+          },
+          {
+            "segment_id": "P04-T05",
+            "speaker": "interviewer",
+            "text": "How well does importing transactions from Harborline Credit Union work for you?"
+          },
+          {
+            "segment_id": "P04-T06",
+            "speaker": "participant",
+            "text": "VaultSync is the one part of PebbleLedger that constantly lets me down. My Harborline Credit Union feed breaks almost every week, throwing a vague sync error until I reconnect it manually. Still, I strongly want VaultSync fixed because I hate manual data entry and I will not spend my evenings exporting manual CSV files from my credit union portal. When VaultSync actually works, it saves me hours every month—it just needs reliable regional credit-union connectors."
+          },
+          {
+            "segment_id": "P04-T07",
+            "speaker": "interviewer",
+            "text": "How do you feel about paying a one-time fee versus a recurring subscription for PebbleLedger?"
+          },
+          {
+            "segment_id": "P04-T08",
+            "speaker": "participant",
+            "text": "I am completely opposed to recurring subscriptions for a budgeting tool. Paying a one-time purchase fee of $25 to $35 lifetime is the only reason a graduate student like me could justify buying PebbleLedger in the first place. If you force a recurring monthly or annual subscription, I will churn immediately and go back to a plain text ledger. Do not turn a simple personal-finance utility into another endless subscription."
+          }
+        ]
+      }
+    },
+    {
+      "doc_id": "P05",
+      "source_type": "interview_transcript",
+      "text": "[P05-T01] Interviewer: What financial routines do you run inside PebbleLedger?\n[P05-T02] Participant: I work as a physical therapist and use PebbleLedger to keep our household bills organized alongside a dedicated veterinary emergency fund for my two golden retrievers. My partner and I use JarSplit to split pet food, boarding invoices, and home repair receipts whenever one of us pays upfront. Our checking and savings accounts are with Pinecrest Federal Credit Union, and seeing our monthly essentials next to our pet-care jar gives me real peace of mind. Last winter an unexpected ear infection visit would have blown our grocery budget if we had not already set aside steady monthly transfers in PebbleLedger.\n[P05-T03] Interviewer: How has PulseCap performed for your monthly spending limits?\n[P05-T04] Participant: I really appreciate PulseCap's simplicity. Setting clear monthly caps for dining out, home maintenance, and dog supplies with straightforward push alerts keeps our spending grounded. I actively dislike bloated investment dashboards and over-engineered forecasting tabs that make simple household budgeting feel like day trading. PulseCap gets the basics right without overwhelming you, and the seventy-five percent alert gives us plenty of lead time to adjust our weekend plans before we cross a limit.\n[P05-T05] Interviewer: How do you get transactions from Pinecrest Federal Credit Union into the app?\n[P05-T06] Participant: I use VaultSync, and my main frustration is that the Pinecrest Federal Credit Union feed disconnects nearly every week. Re-authenticating every few days is exhausting, yet I definitely want VaultSync fixed rather than switching to manual workflows. I hate manual entry and find manual CSV uploads clunky and easy to forget when clinic days run late. If VaultSync stayed reliably connected to credit unions, PebbleLedger would be unbeatable.\n[P05-T07] Interviewer: What pricing approach feels fair to you for PebbleLedger?\n[P05-T08] Participant: I insist on a one-time purchase fee around $30 to $35 and firmly reject recurring subscriptions. We already have too many monthly subscriptions nibbling away at our budget, and the whole appeal of PebbleLedger was owning the tool outright with a single payment. If PebbleLedger converts to a mandatory monthly or annual subscription, I will cancel my account and switch away.",
+      "metadata": {
+        "persona_summary": "42yo physical therapist, veterinary fund for two golden retrievers, Pinecrest Federal Credit Union",
+        "anchors": [
+          "physical therapist",
+          "two golden retrievers",
+          "Pinecrest Federal Credit Union"
+        ],
+        "segments": [
+          {
+            "segment_id": "P05-T01",
+            "speaker": "interviewer",
+            "text": "What financial routines do you run inside PebbleLedger?"
+          },
+          {
+            "segment_id": "P05-T02",
+            "speaker": "participant",
+            "text": "I work as a physical therapist and use PebbleLedger to keep our household bills organized alongside a dedicated veterinary emergency fund for my two golden retrievers. My partner and I use JarSplit to split pet food, boarding invoices, and home repair receipts whenever one of us pays upfront. Our checking and savings accounts are with Pinecrest Federal Credit Union, and seeing our monthly essentials next to our pet-care jar gives me real peace of mind. Last winter an unexpected ear infection visit would have blown our grocery budget if we had not already set aside steady monthly transfers in PebbleLedger."
+          },
+          {
+            "segment_id": "P05-T03",
+            "speaker": "interviewer",
+            "text": "How has PulseCap performed for your monthly spending limits?"
+          },
+          {
+            "segment_id": "P05-T04",
+            "speaker": "participant",
+            "text": "I really appreciate PulseCap's simplicity. Setting clear monthly caps for dining out, home maintenance, and dog supplies with straightforward push alerts keeps our spending grounded. I actively dislike bloated investment dashboards and over-engineered forecasting tabs that make simple household budgeting feel like day trading. PulseCap gets the basics right without overwhelming you, and the seventy-five percent alert gives us plenty of lead time to adjust our weekend plans before we cross a limit."
+          },
+          {
+            "segment_id": "P05-T05",
+            "speaker": "interviewer",
+            "text": "How do you get transactions from Pinecrest Federal Credit Union into the app?"
+          },
+          {
+            "segment_id": "P05-T06",
+            "speaker": "participant",
+            "text": "I use VaultSync, and my main frustration is that the Pinecrest Federal Credit Union feed disconnects nearly every week. Re-authenticating every few days is exhausting, yet I definitely want VaultSync fixed rather than switching to manual workflows. I hate manual entry and find manual CSV uploads clunky and easy to forget when clinic days run late. If VaultSync stayed reliably connected to credit unions, PebbleLedger would be unbeatable."
+          },
+          {
+            "segment_id": "P05-T07",
+            "speaker": "interviewer",
+            "text": "What pricing approach feels fair to you for PebbleLedger?"
+          },
+          {
+            "segment_id": "P05-T08",
+            "speaker": "participant",
+            "text": "I insist on a one-time purchase fee around $30 to $35 and firmly reject recurring subscriptions. We already have too many monthly subscriptions nibbling away at our budget, and the whole appeal of PebbleLedger was owning the tool outright with a single payment. If PebbleLedger converts to a mandatory monthly or annual subscription, I will cancel my account and switch away."
+          }
+        ]
+      }
+    },
+    {
+      "doc_id": "P06",
+      "source_type": "interview_transcript",
+      "text": "[P06-T01] Interviewer: How do you incorporate PebbleLedger into your week?\n[P06-T02] Participant: I work as a bakery manager at a small neighborhood shop and use PebbleLedger strictly for my personal household budget, especially tracking weekend farmers-market produce receipts and pantry staples. When my sister and I host family dinners, we drop the grocery receipts into JarSplit so we can divide ingredients fairly without guessing later. I keep my personal accounts at Redwood Valley Credit Union and check PebbleLedger every Sunday afternoon before planning the next week. Separating everyday household food from holiday hosting ingredients used to be messy, and JarSplit keeps those shared totals completely transparent.\n[P06-T03] Interviewer: What stands out to you—good or bad—about PulseCap?\n[P06-T04] Participant: PulseCap is fantastic because it respects my time. I set monthly caps for dining, groceries, and home goods, and the push alerts let me know immediately when I am nearing my ceiling. I cannot stand bloated forecasting dashboards or complicated investment screens that bury my actual spending limits three menus deep. PulseCap's clean, minimal design is exactly what everyday budgeters need when you are standing in the market aisle deciding whether to splurge on specialty cheese.\n[P06-T05] Interviewer: How do you sync or import transactions from Redwood Valley Credit Union?\n[P06-T06] Participant: I rely on VaultSync, and the constant weekly disconnects with Redwood Valley Credit Union are easily my biggest complaint. Every time I open the app on Sunday, VaultSync says the link expired and makes me redo two-factor codes. Still, I hate manual entry and refuse to mess around with manual CSV uploads—my hands are in dough from four in the morning, so automated bank syncing is essential. Please prioritize fixing VaultSync for regional credit unions.\n[P06-T07] Interviewer: How would you feel about PebbleLedger switching between a one-time fee and a subscription?\n[P06-T08] Participant: I strongly reject recurring subscriptions and want PebbleLedger to stay a one-time purchase around $25 to $35. Every single app on my phone wants a monthly fee now, and I specifically recommended PebbleLedger to friends because you pay once and own it. If you push users into a mandatory recurring subscription, I will churn right away and never look back.",
+      "metadata": {
+        "persona_summary": "35yo bakery manager, tracks farmers-market produce receipts, Redwood Valley Credit Union",
+        "anchors": [
+          "bakery manager",
+          "farmers-market produce",
+          "Redwood Valley Credit Union"
+        ],
+        "segments": [
+          {
+            "segment_id": "P06-T01",
+            "speaker": "interviewer",
+            "text": "How do you incorporate PebbleLedger into your week?"
+          },
+          {
+            "segment_id": "P06-T02",
+            "speaker": "participant",
+            "text": "I work as a bakery manager at a small neighborhood shop and use PebbleLedger strictly for my personal household budget, especially tracking weekend farmers-market produce receipts and pantry staples. When my sister and I host family dinners, we drop the grocery receipts into JarSplit so we can divide ingredients fairly without guessing later. I keep my personal accounts at Redwood Valley Credit Union and check PebbleLedger every Sunday afternoon before planning the next week. Separating everyday household food from holiday hosting ingredients used to be messy, and JarSplit keeps those shared totals completely transparent."
+          },
+          {
+            "segment_id": "P06-T03",
+            "speaker": "interviewer",
+            "text": "What stands out to you—good or bad—about PulseCap?"
+          },
+          {
+            "segment_id": "P06-T04",
+            "speaker": "participant",
+            "text": "PulseCap is fantastic because it respects my time. I set monthly caps for dining, groceries, and home goods, and the push alerts let me know immediately when I am nearing my ceiling. I cannot stand bloated forecasting dashboards or complicated investment screens that bury my actual spending limits three menus deep. PulseCap's clean, minimal design is exactly what everyday budgeters need when you are standing in the market aisle deciding whether to splurge on specialty cheese."
+          },
+          {
+            "segment_id": "P06-T05",
+            "speaker": "interviewer",
+            "text": "How do you sync or import transactions from Redwood Valley Credit Union?"
+          },
+          {
+            "segment_id": "P06-T06",
+            "speaker": "participant",
+            "text": "I rely on VaultSync, and the constant weekly disconnects with Redwood Valley Credit Union are easily my biggest complaint. Every time I open the app on Sunday, VaultSync says the link expired and makes me redo two-factor codes. Still, I hate manual entry and refuse to mess around with manual CSV uploads—my hands are in dough from four in the morning, so automated bank syncing is essential. Please prioritize fixing VaultSync for regional credit unions."
+          },
+          {
+            "segment_id": "P06-T07",
+            "speaker": "interviewer",
+            "text": "How would you feel about PebbleLedger switching between a one-time fee and a subscription?"
+          },
+          {
+            "segment_id": "P06-T08",
+            "speaker": "participant",
+            "text": "I strongly reject recurring subscriptions and want PebbleLedger to stay a one-time purchase around $25 to $35. Every single app on my phone wants a monthly fee now, and I specifically recommended PebbleLedger to friends because you pay once and own it. If you push users into a mandatory recurring subscription, I will churn right away and never look back."
+          }
+        ]
+      }
+    },
+    {
+      "doc_id": "P07",
+      "source_type": "interview_transcript",
+      "text": "[P07-T01] Interviewer: Describe how you organize your finances with PebbleLedger.\n[P07-T02] Participant: I am a freelance illustrator, so my income arrives in uneven project chunks and I use PebbleLedger to ring-fence quarterly tax jars alongside studio art-supply receipts. Whenever I share studio rent or framing shipping costs with another artist, I log the receipt in JarSplit so our shared expenses stay crystal clear. My checking account is at Clearwater Savings Bank, and having simple category tracking keeps quarterly estimated taxes from sneaking up on me. Every time a book-cover check clears, I immediately earmark thirty percent into my tax jar and check how much cushion remains for paper, ink, and rent.\n[P07-T03] Interviewer: How does PulseCap work for irregular freelance spending?\n[P07-T04] Participant: PulseCap works brilliantly even with variable income because its simplicity keeps me focused on fixed monthly caps for rent, groceries, and art materials. The push alerts warn me cleanly when studio supply spending creeps up without lecturing me. I really dislike bloated investment portals and complex forecasting dashboards that assume a rigid corporate paycheck; PulseCap stays simple and genuinely helpful when you just want honest spending guardrails.\n[P07-T05] Interviewer: How do you pull transactions from Clearwater Savings Bank into PebbleLedger?\n[P07-T06] Participant: I depend on VaultSync to pull transactions from Clearwater Savings Bank, and its weekly disconnects are maddening. At least once a week VaultSync loses authorization and misses three days of debit card charges until I re-link it. Even so, I hate manual entry and manual CSV uploads—between client deadlines and invoicing, I need automated bank syncing to just work smoothly. Fixing VaultSync reliability would immediately double how much I trust the app.\n[P07-T07] Interviewer: What is your stance on one-time pricing versus a recurring subscription for PebbleLedger?\n[P07-T08] Participant: As a freelancer, I aggressively avoid recurring monthly or annual subscriptions because fixed overhead hurts during slow client months. I insist on a one-time purchase fee around $25 to $35 lifetime—that upfront transparency is why I picked PebbleLedger. If PebbleLedger switched to a mandatory recurring subscription, I would cancel and walk away immediately.",
+      "metadata": {
+        "persona_summary": "29yo freelance illustrator, tracks quarterly tax jars and studio art supplies, Clearwater Savings Bank",
+        "anchors": [
+          "freelance illustrator",
+          "quarterly tax jars",
+          "Clearwater Savings Bank"
+        ],
+        "segments": [
+          {
+            "segment_id": "P07-T01",
+            "speaker": "interviewer",
+            "text": "Describe how you organize your finances with PebbleLedger."
+          },
+          {
+            "segment_id": "P07-T02",
+            "speaker": "participant",
+            "text": "I am a freelance illustrator, so my income arrives in uneven project chunks and I use PebbleLedger to ring-fence quarterly tax jars alongside studio art-supply receipts. Whenever I share studio rent or framing shipping costs with another artist, I log the receipt in JarSplit so our shared expenses stay crystal clear. My checking account is at Clearwater Savings Bank, and having simple category tracking keeps quarterly estimated taxes from sneaking up on me. Every time a book-cover check clears, I immediately earmark thirty percent into my tax jar and check how much cushion remains for paper, ink, and rent."
+          },
+          {
+            "segment_id": "P07-T03",
+            "speaker": "interviewer",
+            "text": "How does PulseCap work for irregular freelance spending?"
+          },
+          {
+            "segment_id": "P07-T04",
+            "speaker": "participant",
+            "text": "PulseCap works brilliantly even with variable income because its simplicity keeps me focused on fixed monthly caps for rent, groceries, and art materials. The push alerts warn me cleanly when studio supply spending creeps up without lecturing me. I really dislike bloated investment portals and complex forecasting dashboards that assume a rigid corporate paycheck; PulseCap stays simple and genuinely helpful when you just want honest spending guardrails."
+          },
+          {
+            "segment_id": "P07-T05",
+            "speaker": "interviewer",
+            "text": "How do you pull transactions from Clearwater Savings Bank into PebbleLedger?"
+          },
+          {
+            "segment_id": "P07-T06",
+            "speaker": "participant",
+            "text": "I depend on VaultSync to pull transactions from Clearwater Savings Bank, and its weekly disconnects are maddening. At least once a week VaultSync loses authorization and misses three days of debit card charges until I re-link it. Even so, I hate manual entry and manual CSV uploads—between client deadlines and invoicing, I need automated bank syncing to just work smoothly. Fixing VaultSync reliability would immediately double how much I trust the app."
+          },
+          {
+            "segment_id": "P07-T07",
+            "speaker": "interviewer",
+            "text": "What is your stance on one-time pricing versus a recurring subscription for PebbleLedger?"
+          },
+          {
+            "segment_id": "P07-T08",
+            "speaker": "participant",
+            "text": "As a freelancer, I aggressively avoid recurring monthly or annual subscriptions because fixed overhead hurts during slow client months. I insist on a one-time purchase fee around $25 to $35 lifetime—that upfront transparency is why I picked PebbleLedger. If PebbleLedger switched to a mandatory recurring subscription, I would cancel and walk away immediately."
+          }
+        ]
+      }
+    },
+    {
+      "doc_id": "P08",
+      "source_type": "interview_transcript",
+      "text": "[P08-T01] Interviewer: How do you use PebbleLedger in your weekly routine?\n[P08-T02] Participant: I work as a city bus dispatcher on early shifts and use PebbleLedger to keep household bills tidy and track carpool fuel splits with two coworkers who rotate driving with me. JarSplit makes those weekly gas splits effortless because whoever fills the tank logs the receipt and we settle up every second Friday. I bank with Oakridge Cooperative Bank and like seeing my monthly spending caps at a glance before I head out for my shift. Before adopting PebbleLedger, we kept scribbled gas totals in the glove compartment and always miscounted tolls or bridge fees.\n[P08-T03] Interviewer: What is your view of PulseCap compared with other budgeting features?\n[P08-T04] Participant: PulseCap is spot-on. I like straightforward category spending caps with push alerts when fuel, groceries, or dining approaches the monthly limit. Too many finance apps cram in bloated investment graphs and noisy multi-year forecasting dashboards that nobody on a regular paycheck actually needs. PulseCap's simplicity is why I open PebbleLedger almost every day, and the clean visual bars make it obvious whether our weekend takeout budget still has room.\n[P08-T05] Interviewer: How do you bring Oakridge Cooperative Bank transactions into PebbleLedger?\n[P08-T06] Participant: I use VaultSync, and my biggest complaint is that the Oakridge Cooperative Bank feed drops connection nearly every week. Having to re-enter bank verification codes every Thursday is frustrating, yet I still strongly want VaultSync fixed instead of doing things manually. I hate manual entry and do not want to bother downloading and uploading manual CSV spreadsheets on my home computer. Reliable automatic syncing through VaultSync is the number-one improvement I need.\n[P08-T07] Interviewer: How would you feel about PebbleLedger using a subscription instead of a one-time fee?\n[P08-T08] Participant: I flat-out reject recurring subscriptions for a budgeting app. I paid a fair one-time purchase fee of $30, and that $25 to $35 one-time model is the exact reason I switched to PebbleLedger. If you force a recurring monthly or annual subscription, I will churn immediately—I refuse to pay an endless subscription just to track my own bills.",
+      "metadata": {
+        "persona_summary": "47yo city bus dispatcher, carpool fuel splits with two coworkers, Oakridge Cooperative Bank",
+        "anchors": [
+          "city bus dispatcher",
+          "carpool fuel",
+          "Oakridge Cooperative Bank"
+        ],
+        "segments": [
+          {
+            "segment_id": "P08-T01",
+            "speaker": "interviewer",
+            "text": "How do you use PebbleLedger in your weekly routine?"
+          },
+          {
+            "segment_id": "P08-T02",
+            "speaker": "participant",
+            "text": "I work as a city bus dispatcher on early shifts and use PebbleLedger to keep household bills tidy and track carpool fuel splits with two coworkers who rotate driving with me. JarSplit makes those weekly gas splits effortless because whoever fills the tank logs the receipt and we settle up every second Friday. I bank with Oakridge Cooperative Bank and like seeing my monthly spending caps at a glance before I head out for my shift. Before adopting PebbleLedger, we kept scribbled gas totals in the glove compartment and always miscounted tolls or bridge fees."
+          },
+          {
+            "segment_id": "P08-T03",
+            "speaker": "interviewer",
+            "text": "What is your view of PulseCap compared with other budgeting features?"
+          },
+          {
+            "segment_id": "P08-T04",
+            "speaker": "participant",
+            "text": "PulseCap is spot-on. I like straightforward category spending caps with push alerts when fuel, groceries, or dining approaches the monthly limit. Too many finance apps cram in bloated investment graphs and noisy multi-year forecasting dashboards that nobody on a regular paycheck actually needs. PulseCap's simplicity is why I open PebbleLedger almost every day, and the clean visual bars make it obvious whether our weekend takeout budget still has room."
+          },
+          {
+            "segment_id": "P08-T05",
+            "speaker": "interviewer",
+            "text": "How do you bring Oakridge Cooperative Bank transactions into PebbleLedger?"
+          },
+          {
+            "segment_id": "P08-T06",
+            "speaker": "participant",
+            "text": "I use VaultSync, and my biggest complaint is that the Oakridge Cooperative Bank feed drops connection nearly every week. Having to re-enter bank verification codes every Thursday is frustrating, yet I still strongly want VaultSync fixed instead of doing things manually. I hate manual entry and do not want to bother downloading and uploading manual CSV spreadsheets on my home computer. Reliable automatic syncing through VaultSync is the number-one improvement I need."
+          },
+          {
+            "segment_id": "P08-T07",
+            "speaker": "interviewer",
+            "text": "How would you feel about PebbleLedger using a subscription instead of a one-time fee?"
+          },
+          {
+            "segment_id": "P08-T08",
+            "speaker": "participant",
+            "text": "I flat-out reject recurring subscriptions for a budgeting app. I paid a fair one-time purchase fee of $30, and that $25 to $35 one-time model is the exact reason I switched to PebbleLedger. If you force a recurring monthly or annual subscription, I will churn immediately—I refuse to pay an endless subscription just to track my own bills."
+          }
+        ]
+      }
+    },
+    {
+      "doc_id": "P09",
+      "source_type": "interview_transcript",
+      "text": "[P09-T01] Interviewer: Walk me through your regular workflow in PebbleLedger.\n[P09-T02] Participant: I am a retired municipal librarian living on a fixed pension, so keeping a calm, well-organized household ledger matters deeply to me. When I travel with my sister or split community garden supplies with neighbors, I record the shared receipts in JarSplit so everyone is reimbursed accurately. My accounts are held at Meadowbrook Credit Union, and I review my full monthly categories every Sunday night after dinner with a cup of tea. Having one quiet place for property-tax reserves, home maintenance, and library-book-club dinners lets me enjoy retirement without worrying about surprise shortfalls.\n[P09-T03] Interviewer: How do you feel about PulseCap and the app's overall complexity?\n[P09-T04] Participant: PulseCap is wonderfully clear and respectful of the user. Its simple monthly caps and calm push alerts tell me immediately how my grocery and utility budgets are pacing. I dislike bloated investment trackers and cluttered forecasting dashboards that try to push financial products at retirees. PulseCap keeps budgeting legible, tidy, and stress-free, with large readable progress bars that never require squinting at tiny pie charts.\n[P09-T05] Interviewer: Do you use VaultSync or manual CSV upload for your Meadowbrook Credit Union statements?\n[P09-T06] Participant: I explicitly refuse to use VaultSync automatic bank linking because of serious security and privacy distrust—I will never enter my Meadowbrook Credit Union credentials into a third-party aggregator. Instead, I actively prefer manual CSV upload and export my bank CSVs every Sunday night directly from my credit union's website. Manual CSV import is private, accurate, and keeps me in complete control of my pension records without exposing my banking passwords.\n[P09-T07] Interviewer: What is your perspective on PebbleLedger's pricing—one-time purchase or a small recurring fee?\n[P09-T08] Participant: I am fairly neutral on pricing as long as it stays modest and honest. I enjoy the one-time purchase option, though I could also tolerate a small monthly fee under $4—say $2.50 or $3 a month—if it kept the software private, ad-free, and dependable. Anything steeper than that would feel excessive for a simple household budget tool.",
+      "metadata": {
+        "persona_summary": "63yo retired municipal librarian, exports bank CSVs every Sunday night, Meadowbrook Credit Union",
+        "anchors": [
+          "retired municipal librarian",
+          "every Sunday night",
+          "Meadowbrook Credit Union"
+        ],
+        "segments": [
+          {
+            "segment_id": "P09-T01",
+            "speaker": "interviewer",
+            "text": "Walk me through your regular workflow in PebbleLedger."
+          },
+          {
+            "segment_id": "P09-T02",
+            "speaker": "participant",
+            "text": "I am a retired municipal librarian living on a fixed pension, so keeping a calm, well-organized household ledger matters deeply to me. When I travel with my sister or split community garden supplies with neighbors, I record the shared receipts in JarSplit so everyone is reimbursed accurately. My accounts are held at Meadowbrook Credit Union, and I review my full monthly categories every Sunday night after dinner with a cup of tea. Having one quiet place for property-tax reserves, home maintenance, and library-book-club dinners lets me enjoy retirement without worrying about surprise shortfalls."
+          },
+          {
+            "segment_id": "P09-T03",
+            "speaker": "interviewer",
+            "text": "How do you feel about PulseCap and the app's overall complexity?"
+          },
+          {
+            "segment_id": "P09-T04",
+            "speaker": "participant",
+            "text": "PulseCap is wonderfully clear and respectful of the user. Its simple monthly caps and calm push alerts tell me immediately how my grocery and utility budgets are pacing. I dislike bloated investment trackers and cluttered forecasting dashboards that try to push financial products at retirees. PulseCap keeps budgeting legible, tidy, and stress-free, with large readable progress bars that never require squinting at tiny pie charts."
+          },
+          {
+            "segment_id": "P09-T05",
+            "speaker": "interviewer",
+            "text": "Do you use VaultSync or manual CSV upload for your Meadowbrook Credit Union statements?"
+          },
+          {
+            "segment_id": "P09-T06",
+            "speaker": "participant",
+            "text": "I explicitly refuse to use VaultSync automatic bank linking because of serious security and privacy distrust—I will never enter my Meadowbrook Credit Union credentials into a third-party aggregator. Instead, I actively prefer manual CSV upload and export my bank CSVs every Sunday night directly from my credit union's website. Manual CSV import is private, accurate, and keeps me in complete control of my pension records without exposing my banking passwords."
+          },
+          {
+            "segment_id": "P09-T07",
+            "speaker": "interviewer",
+            "text": "What is your perspective on PebbleLedger's pricing—one-time purchase or a small recurring fee?"
+          },
+          {
+            "segment_id": "P09-T08",
+            "speaker": "participant",
+            "text": "I am fairly neutral on pricing as long as it stays modest and honest. I enjoy the one-time purchase option, though I could also tolerate a small monthly fee under $4—say $2.50 or $3 a month—if it kept the software private, ad-free, and dependable. Anything steeper than that would feel excessive for a simple household budget tool."
+          }
+        ]
+      }
+    },
+    {
+      "doc_id": "P10",
+      "source_type": "interview_transcript",
+      "text": "[P10-T01] Interviewer: How does PebbleLedger fit into how you manage money each month?\n[P10-T02] Participant: I run a one-person bench as an acoustic guitar repair technician and use PebbleLedger to keep household spending separate from workshop lumber, strings, and tool maintenance. My partner and I use JarSplit whenever we split household utility bills or weekend hardware-store runs so nothing gets mixed with my shop receipts. I bank locally with Cedar Bluff Credit Union and sit down every second Friday to reconcile my balances. Keeping spruce-top lumber orders cleanly partitioned from groceries and rent saves me hours every spring when I summarize household costs.\n[P10-T03] Interviewer: What has your experience been with PulseCap?\n[P10-T04] Participant: PulseCap is great precisely because it does not overcomplicate things. Simple category ceilings with timely push alerts let me keep personal dining and entertainment in check without digging through spreadsheets. I hate bloated investment suites and flashy forecasting dashboards that slow down what should be a quick budget check. PulseCap gets straight to the point, and I appreciate that setting up a new monthly cap takes roughly fifteen seconds.\n[P10-T05] Interviewer: How do you load transactions from Cedar Bluff Credit Union into PebbleLedger?\n[P10-T06] Participant: I refuse to turn on VaultSync because I deeply distrust automated open-banking connectors from a privacy and security standpoint. Handing over Cedar Bluff Credit Union credentials to a third-party sync bridge is a risk I will not take. I actively prefer manual CSV upload—importing my biweekly checking CSV statements takes two minutes, keeps my banking credentials private, and works every single time without broken links.\n[P10-T07] Interviewer: How do you feel about paying a one-time price versus a small monthly subscription?\n[P10-T08] Participant: I am mostly neutral on the pricing format as long as it remains reasonable. A one-time fee is obviously nice, but I would tolerate a small monthly fee under $4—around $3 per month—if it meant reliable manual CSV tools and zero advertising or data brokering. Just avoid bloated $10 or $15 monthly tiers.",
+      "metadata": {
+        "persona_summary": "40yo acoustic guitar repair technician, imports biweekly checking CSVs, Cedar Bluff Credit Union",
+        "anchors": [
+          "acoustic guitar repair technician",
+          "workshop lumber",
+          "Cedar Bluff Credit Union"
+        ],
+        "segments": [
+          {
+            "segment_id": "P10-T01",
+            "speaker": "interviewer",
+            "text": "How does PebbleLedger fit into how you manage money each month?"
+          },
+          {
+            "segment_id": "P10-T02",
+            "speaker": "participant",
+            "text": "I run a one-person bench as an acoustic guitar repair technician and use PebbleLedger to keep household spending separate from workshop lumber, strings, and tool maintenance. My partner and I use JarSplit whenever we split household utility bills or weekend hardware-store runs so nothing gets mixed with my shop receipts. I bank locally with Cedar Bluff Credit Union and sit down every second Friday to reconcile my balances. Keeping spruce-top lumber orders cleanly partitioned from groceries and rent saves me hours every spring when I summarize household costs."
+          },
+          {
+            "segment_id": "P10-T03",
+            "speaker": "interviewer",
+            "text": "What has your experience been with PulseCap?"
+          },
+          {
+            "segment_id": "P10-T04",
+            "speaker": "participant",
+            "text": "PulseCap is great precisely because it does not overcomplicate things. Simple category ceilings with timely push alerts let me keep personal dining and entertainment in check without digging through spreadsheets. I hate bloated investment suites and flashy forecasting dashboards that slow down what should be a quick budget check. PulseCap gets straight to the point, and I appreciate that setting up a new monthly cap takes roughly fifteen seconds."
+          },
+          {
+            "segment_id": "P10-T05",
+            "speaker": "interviewer",
+            "text": "How do you load transactions from Cedar Bluff Credit Union into PebbleLedger?"
+          },
+          {
+            "segment_id": "P10-T06",
+            "speaker": "participant",
+            "text": "I refuse to turn on VaultSync because I deeply distrust automated open-banking connectors from a privacy and security standpoint. Handing over Cedar Bluff Credit Union credentials to a third-party sync bridge is a risk I will not take. I actively prefer manual CSV upload—importing my biweekly checking CSV statements takes two minutes, keeps my banking credentials private, and works every single time without broken links."
+          },
+          {
+            "segment_id": "P10-T07",
+            "speaker": "interviewer",
+            "text": "How do you feel about paying a one-time price versus a small monthly subscription?"
+          },
+          {
+            "segment_id": "P10-T08",
+            "speaker": "participant",
+            "text": "I am mostly neutral on the pricing format as long as it remains reasonable. A one-time fee is obviously nice, but I would tolerate a small monthly fee under $4—around $3 per month—if it meant reliable manual CSV tools and zero advertising or data brokering. Just avoid bloated $10 or $15 monthly tiers."
+          }
+        ]
+      }
+    },
+    {
+      "doc_id": "P11",
+      "source_type": "interview_transcript",
+      "text": "[P11-T01] Interviewer: How are you using PebbleLedger week to week?\n[P11-T02] Participant: I am a commercial florist and use PebbleLedger to stay on top of my household finances while also reconciling shared weekend wedding flower receipts with my studio partner inside JarSplit. JarSplit is super practical for splitting wholesale market receipts on Saturday mornings before we forget who paid for ribbons, floral foam, or ceramic vases. My checking account is with Sunburst Regional Credit Union, and PebbleLedger keeps my busy seasonal months organized. During peak June wedding weekends, having shared supply totals logged right beside my personal bills stops receipts from vanishing in my delivery van.\n[P11-T03] Interviewer: What is your take on PulseCap and the reporting features?\n[P11-T04] Participant: PulseCap is clean and easy to read, though my feelings are slightly mixed because my seasonal spending fluctuates and I wish category caps supported simple multi-month rollover. That said, I still do not want bloated investment dashboards or complicated forecasting charts—just a modest rollover toggle inside PulseCap would keep it practical without adding clutter. The push alerts themselves are helpful and crisp, even when a busy event month forces me to adjust my dining cap.\n[P11-T05] Interviewer: How do you pull Sunburst Regional Credit Union transactions into PebbleLedger?\n[P11-T06] Participant: I use VaultSync and badly need the Sunburst Regional Credit Union feed fixed because it disconnects almost every week right before weekend events. Manual entry is out of the question for me—I hate typing receipts and I have zero desire to fuss with manual CSV uploads after fourteen-hour wedding setups. Dependable VaultSync auto-sync is the main feature that keeps me using PebbleLedger.\n[P11-T07] Interviewer: How would you respond if PebbleLedger switched pricing models?\n[P11-T08] Participant: I reject recurring monthly or annual subscriptions completely for a personal budgeting app. I bought PebbleLedger for a one-time purchase fee of $35 and expect it to remain a one-time purchase around $25 to $35 lifetime. If you force users onto a recurring subscription, I will cancel and churn to an offline spreadsheet immediately.",
+      "metadata": {
+        "persona_summary": "36yo commercial florist, reconciles wedding flower receipts with partner, Sunburst Regional Credit Union",
+        "anchors": [
+          "commercial florist",
+          "wedding flower receipts",
+          "Sunburst Regional Credit Union"
+        ],
+        "segments": [
+          {
+            "segment_id": "P11-T01",
+            "speaker": "interviewer",
+            "text": "How are you using PebbleLedger week to week?"
+          },
+          {
+            "segment_id": "P11-T02",
+            "speaker": "participant",
+            "text": "I am a commercial florist and use PebbleLedger to stay on top of my household finances while also reconciling shared weekend wedding flower receipts with my studio partner inside JarSplit. JarSplit is super practical for splitting wholesale market receipts on Saturday mornings before we forget who paid for ribbons, floral foam, or ceramic vases. My checking account is with Sunburst Regional Credit Union, and PebbleLedger keeps my busy seasonal months organized. During peak June wedding weekends, having shared supply totals logged right beside my personal bills stops receipts from vanishing in my delivery van."
+          },
+          {
+            "segment_id": "P11-T03",
+            "speaker": "interviewer",
+            "text": "What is your take on PulseCap and the reporting features?"
+          },
+          {
+            "segment_id": "P11-T04",
+            "speaker": "participant",
+            "text": "PulseCap is clean and easy to read, though my feelings are slightly mixed because my seasonal spending fluctuates and I wish category caps supported simple multi-month rollover. That said, I still do not want bloated investment dashboards or complicated forecasting charts—just a modest rollover toggle inside PulseCap would keep it practical without adding clutter. The push alerts themselves are helpful and crisp, even when a busy event month forces me to adjust my dining cap."
+          },
+          {
+            "segment_id": "P11-T05",
+            "speaker": "interviewer",
+            "text": "How do you pull Sunburst Regional Credit Union transactions into PebbleLedger?"
+          },
+          {
+            "segment_id": "P11-T06",
+            "speaker": "participant",
+            "text": "I use VaultSync and badly need the Sunburst Regional Credit Union feed fixed because it disconnects almost every week right before weekend events. Manual entry is out of the question for me—I hate typing receipts and I have zero desire to fuss with manual CSV uploads after fourteen-hour wedding setups. Dependable VaultSync auto-sync is the main feature that keeps me using PebbleLedger."
+          },
+          {
+            "segment_id": "P11-T07",
+            "speaker": "interviewer",
+            "text": "How would you respond if PebbleLedger switched pricing models?"
+          },
+          {
+            "segment_id": "P11-T08",
+            "speaker": "participant",
+            "text": "I reject recurring monthly or annual subscriptions completely for a personal budgeting app. I bought PebbleLedger for a one-time purchase fee of $35 and expect it to remain a one-time purchase around $25 to $35 lifetime. If you force users onto a recurring subscription, I will cancel and churn to an offline spreadsheet immediately."
+          }
+        ]
+      }
+    },
+    {
+      "doc_id": "P12",
+      "source_type": "interview_transcript",
+      "text": "[P12-T01] Interviewer: How do you use PebbleLedger to manage your budget?\n[P12-T02] Participant: I am a marine biologist who spends weeks near coastal research stations, so I use PebbleLedger to track personal bills alongside university field-gear reimbursements. When colleagues and I share rental van fuel or boat-docking supplies, JarSplit lets us divide receipts cleanly so reimbursement forms match to the penny. I bank with Tidewater Community Credit Union and check my monthly category totals whenever I return from field trips. Keeping out-of-pocket dry-bag and sample-jar costs clearly tagged saves me from absorbing research expenses into my personal checking balance.\n[P12-T03] Interviewer: What do you think of PulseCap for tracking your categories?\n[P12-T04] Participant: PulseCap is refreshingly clean, though I am mildly mixed on rigid monthly resets because my field trips often span across two calendar months. I definitely do not want bloated investment trackers or complex forecasting dashboards, just a lightweight way to carry unused travel allowance across adjacent months while keeping PulseCap's crisp design. Overall the visual layout is far calmer than the noisy wealth-management apps I tested before.\n[P12-T05] Interviewer: Do you connect Tidewater Community Credit Union through VaultSync or import CSVs?\n[P12-T06] Participant: I explicitly refuse to use VaultSync automatic bank linking due to privacy and security distrust—I do not share my Tidewater Community Credit Union credentials with third-party aggregators. I actively prefer manual CSV upload and upload my monthly checking CSV exports myself when I get back from coastal sampling trips. Manual CSV upload is transparent, secure, and never breaks while I am offline.\n[P12-T07] Interviewer: Where do you stand on one-time pricing versus a recurring fee for PebbleLedger?\n[P12-T08] Participant: I am neutral on the exact pricing model as long as it stays modest. A one-time fee is great, and I could also tolerate a small monthly fee under $4—around $2 to $3.50 a month—if PebbleLedger stays private and respects manual CSV users. A high-priced subscription would lose me, though.",
+      "metadata": {
+        "persona_summary": "33yo marine biologist, tracks field-gear reimbursements, Tidewater Community Credit Union",
+        "anchors": [
+          "marine biologist",
+          "field-gear reimbursements",
+          "Tidewater Community Credit Union"
+        ],
+        "segments": [
+          {
+            "segment_id": "P12-T01",
+            "speaker": "interviewer",
+            "text": "How do you use PebbleLedger to manage your budget?"
+          },
+          {
+            "segment_id": "P12-T02",
+            "speaker": "participant",
+            "text": "I am a marine biologist who spends weeks near coastal research stations, so I use PebbleLedger to track personal bills alongside university field-gear reimbursements. When colleagues and I share rental van fuel or boat-docking supplies, JarSplit lets us divide receipts cleanly so reimbursement forms match to the penny. I bank with Tidewater Community Credit Union and check my monthly category totals whenever I return from field trips. Keeping out-of-pocket dry-bag and sample-jar costs clearly tagged saves me from absorbing research expenses into my personal checking balance."
+          },
+          {
+            "segment_id": "P12-T03",
+            "speaker": "interviewer",
+            "text": "What do you think of PulseCap for tracking your categories?"
+          },
+          {
+            "segment_id": "P12-T04",
+            "speaker": "participant",
+            "text": "PulseCap is refreshingly clean, though I am mildly mixed on rigid monthly resets because my field trips often span across two calendar months. I definitely do not want bloated investment trackers or complex forecasting dashboards, just a lightweight way to carry unused travel allowance across adjacent months while keeping PulseCap's crisp design. Overall the visual layout is far calmer than the noisy wealth-management apps I tested before."
+          },
+          {
+            "segment_id": "P12-T05",
+            "speaker": "interviewer",
+            "text": "Do you connect Tidewater Community Credit Union through VaultSync or import CSVs?"
+          },
+          {
+            "segment_id": "P12-T06",
+            "speaker": "participant",
+            "text": "I explicitly refuse to use VaultSync automatic bank linking due to privacy and security distrust—I do not share my Tidewater Community Credit Union credentials with third-party aggregators. I actively prefer manual CSV upload and upload my monthly checking CSV exports myself when I get back from coastal sampling trips. Manual CSV upload is transparent, secure, and never breaks while I am offline."
+          },
+          {
+            "segment_id": "P12-T07",
+            "speaker": "interviewer",
+            "text": "Where do you stand on one-time pricing versus a recurring fee for PebbleLedger?"
+          },
+          {
+            "segment_id": "P12-T08",
+            "speaker": "participant",
+            "text": "I am neutral on the exact pricing model as long as it stays modest. A one-time fee is great, and I could also tolerate a small monthly fee under $4—around $2 to $3.50 a month—if PebbleLedger stays private and respects manual CSV users. A high-priced subscription would lose me, though."
+          }
+        ]
+      }
+    }
+  ]
+}
